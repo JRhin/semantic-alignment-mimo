@@ -171,7 +171,7 @@ You're ready to go! 🚀
 
 If you find this code useful for your research, please consider citing the following paper:
 
-```
+```bibtex
 @INPROCEEDINGS{pandolfo2025mimo,
   author={Pandolfo, Mario Edoardo and Fiorellino, Simone and Strinati, Emilio Calvanese and Di Lorenzo, Paolo},
   booktitle={2025 International Joint Conference on Neural Networks (IJCNN)}, 
